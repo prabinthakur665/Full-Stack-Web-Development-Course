@@ -1,1 +1,1 @@
-# Full-Stack-Web-Development-Course
+A Complete Web Application Programming repository—covering HTML5/CSS3 & Bootstrap, JavaScript (ES6+), jQuery, React SPAs, Django backend & ORM, RESTful APIs, Web Security (XSS, CSRF, SQLi, JWT), DevOps/CI-CD, and PWAs with tutorials and lab projects.
